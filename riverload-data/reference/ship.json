@@ -1,0 +1,18 @@
+{
+ "cemt_class": "Va",
+ "length_m": 110.0,
+ "beam_m": 11.45,
+ "max_draught_cm": 350.0,
+ "light_draught_cm": 100.6,
+ "tpc_t_per_cm": 11.63,
+ "design_deadweight_t": 2900.0,
+ "mctc_tm_per_cm": 98.1,
+ "n_bays": 12,
+ "n_across": 4,
+ "n_tiers": 4,
+ "bay_pitch_m": 6.5,
+ "stack_limit_t": 90.0,
+ "trim_limit_cm": 30.0,
+ "safety_margin_cm": 30.0,
+ "speed_note": "sailing speeds are EURIS calspeed_up per waterway (REAL), independent of load"
+}

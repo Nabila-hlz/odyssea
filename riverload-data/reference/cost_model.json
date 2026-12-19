@@ -1,0 +1,17 @@
+{
+ "c_t_eur_per_h": 300.0,
+ "c_b_eur_per_h": 80.0,
+ "rehandle_eur_per_move": 120.0,
+ "lambda_eur": 1000000.0,
+ "grounding_kappa": 1.0,
+ "lock_cycle_h": 1.0,
+ "lock_queue_mean_h": 0.5,
+ "lock_queue_max_h": 3.0,
+ "port_dwell_h": 6.0,
+ "slots": {
+  "n": 25,
+  "step_h": 6,
+  "centre": 12,
+  "lead_h": 48
+ }
+}
